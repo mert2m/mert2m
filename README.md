@@ -64,11 +64,11 @@ Hi, I'm [Mert POLAT](https://www.linkedin.com/in/mertt-polat/), a DevOps/Cloud E
 
 ### :card_index: Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [LitmusChaos without ChaosCenter: an execution-plane-only setup for CI/CD](https://medium.com/@merttpolat/litmuschaos-without-chaoscenter-an-execution-plane-only-setup-for-ci-cd-759cc9e3c51c?source=rss-5900ce6c3f47------2)
 - [Reading Kubernetes v1.38 like a chaos engineer](https://medium.com/@merttpolat/reading-kubernetes-v1-38-like-a-chaos-engineer-3b558c3d9f47?source=rss-5900ce6c3f47------2)
 - [The Tool That Tests Your Resilience Can Take Down Your Cluster](https://medium.com/intertechit/the-tool-that-tests-your-resilience-can-take-down-your-cluster-7168405f74fd?source=rss-5900ce6c3f47------2)
 - [Building a Production Chaos Engineering Platform: From Manual Operations to Automated Resilience…](https://medium.com/intertechit/building-a-production-chaos-engineering-platform-from-manual-operations-to-automated-resilience-38c9c6fc96dd?source=rss-5900ce6c3f47------2)
 - [Production’da Chaos Engineering Platformu: Manuel İşlerden Oto. Dayanıklılık Testine](https://medium.com/intertechit/productionda-chaos-engineering-platformu-manuel-i%CC%87%C5%9Flerden-oto-dayan%C4%B1kl%C4%B1l%C4%B1k-testine-2804f704144a?source=rss-5900ce6c3f47------2)
-- [Docker Desktop 4.40: Transforming Local AI Development with Model Runner and Enhanced AI Tools](https://medium.com/devopsturkiye/docker-desktop-4-40-transforming-local-ai-development-with-model-runner-and-enhanced-ai-tools-e90a668b5d76?source=rss-5900ce6c3f47------2)
 <!-- BLOG-POST-LIST:END -->
 
 <div align="left">
